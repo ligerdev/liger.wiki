@@ -1,3 +1,5 @@
+Click on the start (green) button below to access the videos
+
 1. [![Interface](https://github.com/ligerdev/liger/blob/master/src/plugins/designer/images/run_small.png)](https://drive.google.com/file/d/1o4TUttEzoKD03ENeCjjJn2jzR4W8Ely2/view?usp=sharing) Interface
 
 2. [![Create a workflow](https://github.com/ligerdev/liger/blob/master/src/plugins/designer/images/run_small.png)](https://drive.google.com/file/d/1aSgoA4uKSmG_eyvIUqIRobzfRgABbV1Q/view?usp=sharing) Create a workflow
