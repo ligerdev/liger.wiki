@@ -1,6 +1,5 @@
 Welcome to the Liger wiki!
 
-Menu
 1. [Video tutorials](./Video-Tutorials)
 
 
