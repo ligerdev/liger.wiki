@@ -1,7 +1,7 @@
 Welcome to the Liger wiki!
 
 1. [Video tutorials](./Video-Tutorials)
-2. [Installers](./Installers)
+
 
 
 
